@@ -1,2 +1,8 @@
 node_modules/
 .railway/
+pitch-params.json
+pitch-t1-draft.md
+send-envelope.json
+send_pitch.py
+send_fixup.py
+shots/
