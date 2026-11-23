@@ -6,3 +6,5 @@ send-envelope.json
 send_pitch.py
 send_fixup.py
 shots/
+DEPLOY.md
+PITCH.md
