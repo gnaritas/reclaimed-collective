@@ -1,0 +1,12 @@
+{
+  "name": "reclaimed-collective",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reclaimed Collective — curated resale & consignment boutique, Jefferson City MO (websites desk, t_95f99fb5)",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
