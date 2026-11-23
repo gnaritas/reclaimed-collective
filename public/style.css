@@ -84,7 +84,7 @@ section.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,
 /* quote band */
 .band.quote{background:var(--pine);color:var(--cream);border-bottom:0}
 .band.quote blockquote{max-width:820px;margin:0 auto;text-align:center}
-.band.quote q{display:block;font-size:clamp(1.3rem,2.6vw,1.7rem);font-style:italic;line-height:1.4;quotes:"\u201C" "\u201D"}
+.band.quote q{display:block;font-size:clamp(1.3rem,2.6vw,1.7rem);font-style:italic;line-height:1.4;quotes:"“" "”" "‘" "’"}
 .band.quote cite{display:block;font-family:var(--ui);font-size:.8rem;font-style:normal;color:var(--brass);letter-spacing:.05em;margin-top:16px}
 
 /* steps */
