@@ -108,6 +108,7 @@ http.createServer((req, res) => {
       });
     });
   }
+  if (p === "/404") return serve404(res); // literal path keeps its 404 status (lane walk convention)
   if (req.method === "GET" || req.method === "HEAD") return serveStatic(p, res);
   res.writeHead(405, { "content-type": "text/plain", ...NOINDEX });
   res.end("method not allowed");
